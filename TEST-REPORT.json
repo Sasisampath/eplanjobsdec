@@ -1,0 +1,46 @@
+{
+  "verifiedDate": "2026-12-24",
+  "staticPassed": 13,
+  "checks": [
+    "90 verified listings with unique IDs and URLs",
+    "84 exact unique titles; repeated requisitions preserved",
+    "all 90 official URLs validated and metadata consistent",
+    "no unverified fresher classifications",
+    "11 verified populated editorial categories",
+    "JS data matches structured snapshot",
+    "JavaScript syntax",
+    "HTML IDs unique",
+    "all local scripts, images and CSS exist",
+    "internal anchors resolve",
+    "social cover is 1200x630",
+    "authentic source assets decode",
+    "Vercel static root configuration"
+  ],
+  "interactionPassed": 12,
+  "interactionChecks": [
+    "initial 90 total, 18 cards, pagination available",
+    "all 90 listings load without duplicates",
+    "all 90 Apply Now links match their individual official URLs",
+    "search by title",
+    "search by verified skill",
+    "search no results and reset",
+    "departments and matching counts",
+    "every experience filter",
+    "freshers filter reports no explicitly eligible roles",
+    "employment filter",
+    "combined filters and dynamic counts",
+    "clear filters restores display and pagination"
+  ],
+  "sourceVerification": {
+    "boardCount": 90,
+    "individualPagesWithApplicationControl": 90,
+    "uniqueTitles": 84,
+    "governmentAnnouncementConfirmed": true,
+    "sourceImagesDownloaded": true
+  },
+  "limitations": [
+    "Local Chromium browser binary unavailable; actual visual browser and Instagram in-app rendering not yet verified. Interaction tests run with a lightweight DOM fixture.",
+    "LinkedIn external search results may require sign-in.",
+    "Vercel deployment requires importing or connecting the GitHub repository; source itself requires no build."
+  ]
+}
